@@ -1,4 +1,4 @@
-## Display types
+## Field Display types
 All display types used in code are defined [here](https://github.com/lblod/ember-submission-form-fields/blob/master/addon/utils/display-type.js#L136)
 * [alert](http://lblod.data.gift/display-types/alert)
 * [bestuursorgaanSelector](http://lblod.data.gift/display-types/bestuursorgaanSelector)
