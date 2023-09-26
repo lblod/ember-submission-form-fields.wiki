@@ -25,7 +25,8 @@ All display types used in code are defined [here](https://github.com/lblod/ember
 * [customSearch](http://lblod.data.gift/display-types/customSearch)
 * [dateRange](http://lblod.data.gift/display-types/dateRange)
 * [search](http://lblod.data.gift/display-types/search)
-### Example defaultInput
+### Displaytype examples
+#### defaultInput
 ```ttl
 fields:testField a form:Field ;
     sh:name "Test field name" ;
@@ -33,7 +34,7 @@ fields:testField a form:Field ;
     form:displayType displayTypes:defaultInput ;
     sh:group fields:groupWhereMyFieldIsIncluded .
 ```
-### Example conceptSchemeSelector
+#### conceptSchemeSelector
 ```ttl
 fields:myOptionsSelector a form:Field ;
   sh:name "Validation type" ;
