@@ -48,3 +48,21 @@ fields:myOptionsSelector a form:Field ;
   sh:group ext:groupWhereMyFieldIsIncluded .
 ```
 
+### Form condition types
+* [MatchValues](http://lblod.data.gift/vocabularies/forms/MatchValues)
+* [SingleCodelistValue](http://lblod.data.gift/vocabularies/forms/SingleCodelistValue)
+
+### Conditon type examples
+
+#### MatchValues
+```ttl
+form:conditions
+      [ a form:MatchValues ;
+```
+
+#### SingleCodelistValue
+```
+form:conditions
+      [ a form:SingleCodelistValue ;
+```
+
