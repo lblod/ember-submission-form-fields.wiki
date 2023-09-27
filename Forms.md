@@ -56,13 +56,15 @@ fields:myOptionsSelector a form:Field ;
 
 #### MatchValues
 ```ttl
-form:conditions
+fields:myConditionalField a form:ConditionalFieldGroup ;
+  form:conditions
       [ a form:MatchValues ;
 ```
 
 #### SingleCodelistValue
 ```
-form:conditions
+fields:myConditionalField a form:ConditionalFieldGroup ;
+  form:conditions
       [ a form:SingleCodelistValue ;
 ```
 
