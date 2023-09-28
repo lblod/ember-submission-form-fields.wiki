@@ -105,6 +105,26 @@ fieldGroups:RequiredValidationFieldGroup a form:FieldGroup ;
       sh:group ext:formFieldPg .
 ```
 
+**Add the conditional field group to your selection field**
+```ttl
+fields:validatonSelectorF a form:Field ;
+  sh:name "Validation type" ;
+  sh:order 2 ;
+  sh:path rdf:type ;
+  form:help """
+   """;
+  form:validations 
+    [ a form:RequiredConstraint ;
+        form:grouping form:Bag ;
+        sh:path rdf:type ;
+        sh:resultMessage "Dit veld is verplicht."@nl
+    ] ;
+  form:displayType displayTypes:conceptSchemeSelector ;
+  form:options """{"conceptScheme":"http://lblod.data.gift/concept-schemes/dde3d2a3-e848-47ea-ba44-0f2e565f04ab","searchEnabled":true}""" ;
+  sh:group ext:formFieldPg ;
+  form:hasConditionalFieldGroup fields:maxLengthValidationCFG .
+```
+
 ## Validation
 
 ### Grouping types
