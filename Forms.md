@@ -84,6 +84,15 @@ nodes:myCoolValidationNode
     sh:order 1;
     sh:resultMessage "Dit veld is verplicht.".
 ```
+
+##### MatchEvery example
+```ttl
+nodes:myCoolValidationNode
+    a form:ExactValueConstraint ;
+    form:grouping form:MatchSome ;
+    form:customValue "1" ;
+```
+
 ##### MatchEvery example
 ```ttl
 nodes:myCoolValidationNode
