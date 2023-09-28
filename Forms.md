@@ -85,7 +85,7 @@ nodes:myCoolValidationNode
     sh:resultMessage "Dit veld is verplicht.".
 ```
 
-##### MatchEvery example
+##### MatchSome example
 ```ttl
 nodes:myCoolValidationNode
     a form:ExactValueConstraint ;
