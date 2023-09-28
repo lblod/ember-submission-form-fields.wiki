@@ -144,7 +144,20 @@ ext:validationsFG a form:FieldGroup ;
 
 ### Validation types
 
-* ...
+* [RequiredConstraint](http://lblod.data.gift/vocabularies/forms/RequiredConstraint)
+* [MaxLength](http://lblod.data.gift/vocabularies/forms/MaxLength)
+* [Codelist](http://lblod.data.gift/vocabularies/forms/Codelist)
+* [ExactValueConstraint](http://lblod.data.gift/vocabularies/forms/ExactValueConstraint)
+* [UriConstraint](http://lblod.data.gift/vocabularies/forms/UriConstraint)
+* [ValidDate](http://lblod.data.gift/vocabularies/forms/ValidDate)
+* [ValidDateTime](http://lblod.data.gift/vocabularies/forms/ValidDateTime)
+* [ValidInteger](http://lblod.data.gift/vocabularies/forms/ValidInteger)
+* [PositiveNumber](http://lblod.data.gift/vocabularies/forms/PositiveNumber)
+* [ConceptSchemeConstraint](http://lblod.data.gift/vocabularies/forms/ConceptSchemeConstraint)
+* [ValidYear](http://lblod.data.gift/vocabularies/forms/ValidYear)
+* [ValidEmail](http://lblod.data.gift/vocabularies/forms/ValidEmail)
+* [ValidIBAN](http://lblod.data.gift/vocabularies/forms/ValidIBAN)
+* [ValidPhoneNumber](http://lblod.data.gift/vocabularies/forms/ValidPhoneNumber)
 
 ### Grouping types
 * [Bag](http://lblod.data.gift/vocabularies/forms/Bag): validator is expected to be able to do some custom validation a collection off values
