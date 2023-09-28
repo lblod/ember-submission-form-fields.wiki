@@ -125,6 +125,21 @@ fields:validatonSelectorF a form:Field ;
   form:hasConditionalFieldGroup fields:maxLengthValidationCFG .
 ```
 
+**Add the selector to the a property group or subform**
+```ttl
+# SubForm
+ext:formValidationValueItem a form:SubForm ;
+  form:hasFieldGroup ext:validationsFG ;
+  form:includes ext:validationResultMessageF .
+
+ext:validationsFG a form:FieldGroup ;
+  form:hasField fields:validatonSelectorF .
+```
+```ttl
+# PropertyGroup
+..
+```
+
 ## Validation
 
 ### Grouping types
