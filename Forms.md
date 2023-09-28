@@ -1,3 +1,21 @@
+# Field
+## Field predicates
+* [sh:name](http://www.w3.org/ns/shacl#name)
+* [sh:order](http://www.w3.org/ns/shacl#order)
+* [form:displayType](http://lblod.data.gift/vocabularies/forms/displayType)
+* [sh:group](http://www.w3.org/ns/shacl#group)
+### Examples
+
+#### DefaultInput
+```ttl
+ext:myFieldName a form:Field ;
+      sh:name "Error message" ;
+      sh:order 100 ;
+      sh:path sh:resultMessage ;
+      form:displayType displayTypes:defaultInput ;
+      sh:group ext:formFieldPg .
+```
+
 ## Field Display Types
 All display types used in code are defined [here](https://github.com/lblod/ember-submission-form-fields/blob/master/addon/utils/display-type.js#L136)
 * [alert](http://lblod.data.gift/display-types/alert)
