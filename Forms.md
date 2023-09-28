@@ -89,10 +89,20 @@ fields:maxLengthValidationCFG a form:ConditionalFieldGroup ;
   form:hasFieldGroup fieldGroups:RequiredValidationFieldGroup .
 ```
 
-** Fields that should be shown when option selected
+**Fields that should be shown when option selected**
 ```ttl
 fieldGroups:RequiredValidationFieldGroup a form:FieldGroup ;
   form:hasField ext:validationMaxLengthF .
+```
+
+**Field that needs to be shown**
+```ttl
+ ext:validationMaxLengthF a form:Field ;
+      sh:name "Max characters" ;
+      sh:order 101 ;
+      sh:path form:max ;
+      form:displayType displayTypes:defaultInput ;
+      sh:group ext:formFieldPg .
 ```
 
 ## Validation
