@@ -76,7 +76,7 @@ fields:myConditionalField a form:ConditionalFieldGroup ;
 * [MatchEvery](http://lblod.data.gift/vocabularies/forms/MatchEvery): validator can only process one value BUT all values that get passed to the validator have to adhere
 #### Grouping type examples
 
-##### Bag example
+##### Bag
 ```ttl
 nodes:myCoolValidationNode
     a form:RequiredConstraint;
@@ -85,7 +85,7 @@ nodes:myCoolValidationNode
     sh:resultMessage "Dit veld is verplicht.".
 ```
 
-##### MatchSome example
+##### MatchSome
 ```ttl
 nodes:myCoolValidationNode
     a form:ExactValueConstraint ;
@@ -93,7 +93,7 @@ nodes:myCoolValidationNode
     form:customValue "1" ;
 ```
 
-##### MatchEvery example
+##### MatchEvery
 ```ttl
 nodes:myCoolValidationNode
     a form:MaxLength;
