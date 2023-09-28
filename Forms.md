@@ -68,3 +68,10 @@ fields:myConditionalField a form:ConditionalFieldGroup ;
       [ a form:SingleCodelistValue ;
 ```
 
+## Validation
+
+### Grouping types
+* [Bag](http://lblod.data.gift/vocabularies/forms/Bag): validator is expected to be able to do some custom validation a collection off values
+* [MatchSome](http://lblod.data.gift/vocabularies/forms/MatchSome): validator can only process one value BUT only some (1 or more) off those values that get passed to the validator have to adhere
+* [MatchEvery](http://lblod.data.gift/vocabularies/forms/MatchEvery): validator can only process one value BUT all values that get passed to the validator have to adhere
+
