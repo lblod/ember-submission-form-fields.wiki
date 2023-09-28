@@ -75,3 +75,21 @@ fields:myConditionalField a form:ConditionalFieldGroup ;
 * [MatchSome](http://lblod.data.gift/vocabularies/forms/MatchSome): validator can only process one value BUT only some (1 or more) off those values that get passed to the validator have to adhere
 * [MatchEvery](http://lblod.data.gift/vocabularies/forms/MatchEvery): validator can only process one value BUT all values that get passed to the validator have to adhere
 
+#### Bag example
+```ttl
+nodes:myCoolValidationNode
+    a form:RequiredConstraint;
+    form:grouping form:Bag;
+    sh:order 1;
+    sh:resultMessage "Watch out".
+```
+#### MatchEvery example
+```ttl
+nodes:myCoolValidationNode
+    a form:MaxLength;
+    form:grouping form:MatchEvery;
+    form:max "999";
+    sh:order 1;
+    sh:resultMessage "Watch out".
+```
+
