@@ -177,13 +177,13 @@ ext:validationsFG a form:FieldGroup ;
 * [ValidIBAN](http://lblod.data.gift/vocabularies/forms/ValidIBAN)
 * [ValidPhoneNumber](http://lblod.data.gift/vocabularies/forms/ValidPhoneNumber)
 
-### Grouping types
+## Grouping types
 * [Bag](http://lblod.data.gift/vocabularies/forms/Bag): validator is expected to be able to do some custom validation a collection off values
 * [MatchSome](http://lblod.data.gift/vocabularies/forms/MatchSome): validator can only process one value BUT only some (1 or more) off those values that get passed to the validator have to adhere
 * [MatchEvery](http://lblod.data.gift/vocabularies/forms/MatchEvery): validator can only process one value BUT all values that get passed to the validator have to adhere
-#### Grouping type examples
+### Grouping type examples
 
-##### Bag
+#### Bag
 ```ttl
 nodes:myCoolValidationNode
     a form:RequiredConstraint;
@@ -192,7 +192,7 @@ nodes:myCoolValidationNode
     sh:resultMessage "Dit veld is verplicht.".
 ```
 
-##### MatchSome
+#### MatchSome
 ```ttl
 nodes:myCoolValidationNode
     a form:ExactValueConstraint ;
@@ -200,7 +200,7 @@ nodes:myCoolValidationNode
     form:customValue "1" ;
 ```
 
-##### MatchEvery
+#### MatchEvery
 ```ttl
 nodes:myCoolValidationNode
     a form:MaxLength;
