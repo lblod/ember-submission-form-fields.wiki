@@ -68,6 +68,33 @@ fields:myConditionalField a form:ConditionalFieldGroup ;
       [ a form:SingleCodelistValue ;
 ```
 
+### Creating a conditional field
+**Property Group**
+```ttl
+ext:formFieldPg a form:PropertyGroup;
+  sh:name "Field" ;
+  sh:order 1 .
+```
+
+**Conditional Field Group**
+```ttl
+fields:maxLengthValidationCFG a form:ConditionalFieldGroup ;
+  form:conditions
+    [ a form:SingleCodelistValue ;
+        form:grouping form:Bag ;
+        sh:path rdf:type ;
+        form:conceptScheme concept:dde3d2a3-e848-47ea-ba44-0f2e565f04ab ;
+        form:customValue form:MaxLength
+    ] ;
+  form:hasFieldGroup fieldGroups:RequiredValidationFieldGroup .
+```
+
+** Fields that should be shown when option selected
+```ttl
+fieldGroups:RequiredValidationFieldGroup a form:FieldGroup ;
+  form:hasField ext:validationMaxLengthF .
+```
+
 ## Validation
 
 ### Grouping types
