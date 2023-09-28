@@ -158,9 +158,9 @@ ext:validationsFG a form:FieldGroup ;
 ..
 ```
 
-## Validation
+# Validation
 
-### Validation types
+## Validation types
 
 * [RequiredConstraint](http://lblod.data.gift/vocabularies/forms/RequiredConstraint)
 * [MaxLength](http://lblod.data.gift/vocabularies/forms/MaxLength)
