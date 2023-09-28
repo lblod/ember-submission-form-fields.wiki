@@ -74,22 +74,23 @@ fields:myConditionalField a form:ConditionalFieldGroup ;
 * [Bag](http://lblod.data.gift/vocabularies/forms/Bag): validator is expected to be able to do some custom validation a collection off values
 * [MatchSome](http://lblod.data.gift/vocabularies/forms/MatchSome): validator can only process one value BUT only some (1 or more) off those values that get passed to the validator have to adhere
 * [MatchEvery](http://lblod.data.gift/vocabularies/forms/MatchEvery): validator can only process one value BUT all values that get passed to the validator have to adhere
+#### Grouping type examples
 
-#### Bag example
+##### Bag example
 ```ttl
 nodes:myCoolValidationNode
     a form:RequiredConstraint;
     form:grouping form:Bag;
     sh:order 1;
-    sh:resultMessage "Watch out".
+    sh:resultMessage "Dit veld is verplicht.".
 ```
-#### MatchEvery example
+##### MatchEvery example
 ```ttl
 nodes:myCoolValidationNode
     a form:MaxLength;
     form:grouping form:MatchEvery;
     form:max "999";
     sh:order 1;
-    sh:resultMessage "Watch out".
+    sh:resultMessage "Dit veld is verplicht.".
 ```
 
