@@ -210,3 +210,48 @@ nodes:myCoolValidationNode
     sh:resultMessage "Dit veld is verplicht.".
 ```
 
+# Optional Form Features
+All the underneath features can be added to listings, ex. property group listings
+
+## Remove and Add
+This feature gives the opportunity to add an remove fields or sections of a form.
+
+```ttl
+form:canAdd true;
+form:canRemove true;
+```
+It's also possible to give an addLabel and removeLabel:
+```ttl
+form:addLabel "New section";
+form:removeLabel "Remove section";
+```
+
+
+## Collapsible Fields
+This feature gives the opportunity to make fields or sections collapsible.
+```ttl
+form:canCollapse true;
+```
+
+
+## Change order
+This feature gives the opportunity to change the order of fields or sections.
+```ttl
+form:canChangeOrder true;
+```
+
+An overview how it looks under a listing (here under the listing of propertyGroups or sections in the formbuilder):
+```ttl
+ext:propertyGroupL a form:Listing;
+  form:each ext:propertyGroupItem;
+  form:scope ext:propertyGroupS;
+  form:createGenerator ext:propertyGroupGenerator;
+  form:canAdd true;
+  form:addLabel "New section";
+  form:canRemove true;
+  form:canCollapse true;
+  form:canChangeOrder true;
+  form:removeLabel "Remove section";
+  sh:group ext:mainPg;
+  sh:order 1 .
+```
