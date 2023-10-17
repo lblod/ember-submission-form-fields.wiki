@@ -1,6 +1,6 @@
 Within this addon, a collection of UI components is available. These components are dynamically displayed based on the provided `displayType`. In other words, the `displayType` parameter determines which UI components are presented, offering flexibility and customization to suit specific needs.
 
-## Registering new form field components
+## Registering new form field components TODO remove from readme.md
 
 If your app wants to support display types that aren't supported by the built-in components you can use the `registerFormFields` util.
 
