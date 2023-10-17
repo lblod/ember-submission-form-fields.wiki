@@ -1,0 +1,1 @@
+Within this addon, a collection of UI components is available. These components are dynamically displayed based on the provided `displayType`. In other words, the `displayType` parameter determines which UI components are presented, offering flexibility and customization to suit specific needs.
