@@ -7,5 +7,3 @@ Within this documentation, you will find information on the following key topics
 - [Components](https://github.com/lblod/ember-submission-form-fields/wiki/Components)
 - [Form](https://github.com/lblod/ember-submission-form-fields/wiki/Form)
 
- ## Things to be added to the wiki
-- 
