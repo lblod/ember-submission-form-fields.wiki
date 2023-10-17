@@ -1,9 +1,0 @@
-This addon makes it possible to dynamically display UI components within a frontend application based on the data stored in the RDF-form. In this documentation, we will demonstrate how to effectively utilize this addon in your application, showcasing its features and usage.
-
-## Topics
-Within this documentation, you will find information on the following key topics:
-- [Dummy application](https://github.com/lblod/ember-submission-form-fields/wiki/Forms)
-- [Components](https://github.com/lblod/ember-submission-form-fields/wiki/Components)
-- [Forms](https://github.com/lblod/ember-submission-form-fields/wiki/Forms)
-
- 
