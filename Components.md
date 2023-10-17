@@ -31,10 +31,11 @@ The store will have three **graphs** in these graphs we will separate our config
 
 **metaGraph**: The metagraph will contain the content of `meta.ttl` this information can be used for adding values or options to components.
 
-**sourceGraph**: The _sourceGraph_ is the graph where we pu our final form togheter with the information from the other graphs.
+**sourceGraph**: The _sourceGraph_ is the graph where we put our final form togheter with the information from the other graphs. When parsing the data into the graphs this can contain a default form.
 
 ```js
 import { ForkingStore } from '@lblod/ember-submission-form-fields';
+import { NamedNode } from 'rdflib';
 
 const FORM_GRAPHS = {
   formGraph: new NamedNode('http://data.lblod.info/form'),
