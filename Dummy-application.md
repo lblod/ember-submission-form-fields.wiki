@@ -1,0 +1,1 @@
+This addon includes a demonstration application that serves as a visual showcase for all the components and items featured within. This application allows users to interact with and observe each component or item in action, providing a hands-on experience to better understand their functionality.
