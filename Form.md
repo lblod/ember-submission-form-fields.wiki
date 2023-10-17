@@ -1,3 +1,42 @@
+# Creating form with an input field
+This is an example config file to display an `input field` in the `mainFg` (mainFieldGroup). This example comes from the [`test application`](https://github.com/lblod/ember-submission-form-fields/blob/master/tests/dummy/public/test-forms/basic-fields/form.ttl#L19)
+
+```ttl
+@prefix form: <http://lblod.data.gift/vocabularies/forms/> .
+@prefix sh: <http://www.w3.org/ns/shacl#>.
+@prefix displayTypes: <http://lblod.data.gift/display-types/> .
+@prefix ext: <http://mu.semte.ch/vocabularies/ext/> .
+
+##########################################################
+# form
+##########################################################
+ext:mainFg a form:FieldGroup.
+
+ext:form a form:Form;
+    form:hasFieldGroup ext:mainFg.
+
+##########################################################
+#  property-group
+##########################################################
+ext:mainPg a form:PropertyGroup;
+    sh:description "parent property-group, used to group fields and property-groups together";
+    sh:name "Overview of all basic form fields" ;
+    sh:order 1 .
+
+##########################################################
+# Input
+##########################################################
+ext:inputField a form:Field ;
+    sh:name "Simple input" ;
+    sh:order 220 ;
+    sh:path ext:inputValue ;
+    form:options """{}""" ;
+    form:displayType displayTypes:defaultInput ;
+    sh:group ext:mainPg .
+
+ext:mainFg form:hasField ext:inputField . 
+```
+
 # Field
 ## Field predicates
 * [sh:name](http://www.w3.org/ns/shacl#name)
