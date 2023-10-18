@@ -81,3 +81,5 @@ formStore.parse(formTtl, FORM_GRAPHS.formGraph, 'text/turtle');
 formStore.parse(metaTtl, FORM_GRAPHS.metaGraph, 'text/turtle');
 formStore.parse(dataTtl, FORM_GRAPHS.sourceGraph, 'text/turtle');
 ```
+
+## [Next up `Form`](https://github.com/lblod/ember-submission-form-fields/wiki/Form#creating-a-form-with-an-input-field)
