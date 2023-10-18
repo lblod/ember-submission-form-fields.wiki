@@ -82,6 +82,7 @@ All display types used in code are defined [here](https://github.com/lblod/ember
 * [customSearch](http://lblod.data.gift/display-types/customSearch)
 * [dateRange](http://lblod.data.gift/display-types/dateRange)
 * [search](http://lblod.data.gift/display-types/search)
+
 ### Displaytype examples
 #### defaultInput
 ```ttl
@@ -104,6 +105,39 @@ fields:myOptionsSelector a form:Field ;
   form:options """{"conceptScheme":"http://lblod.data.gift/concept-schemes/c5a91bd7-3eb5-4d69-a51b-9bac6bf345f6","searchEnabled":true}""" ;
   sh:group ext:groupWhereMyFieldIsIncluded .
 ```
+## Grouping types
+* [Bag](http://lblod.data.gift/vocabularies/forms/Bag): validator is expected to be able to do some custom validation a collection off values
+* [MatchSome](http://lblod.data.gift/vocabularies/forms/MatchSome): validator can only process one value BUT only some (1 or more) off those values that get passed to the validator have to adhere
+* [MatchEvery](http://lblod.data.gift/vocabularies/forms/MatchEvery): validator can only process one value BUT all values that get passed to the validator have to adhere
+### Grouping type examples
+
+#### Bag
+```ttl
+nodes:myCoolValidationNode
+    a form:RequiredConstraint;
+    form:grouping form:Bag;
+    sh:order 1;
+    sh:resultMessage "Dit veld is verplicht.".
+```
+
+#### MatchSome
+```ttl
+nodes:myCoolValidationNode
+    a form:ExactValueConstraint ;
+    form:grouping form:MatchSome ;
+    form:customValue "1" ;
+```
+
+#### MatchEvery
+```ttl
+nodes:myCoolValidationNode
+    a form:MaxLength;
+    form:grouping form:MatchEvery;
+    form:max "999";
+    sh:order 1;
+    sh:resultMessage "Dit veld is verplicht.".
+```
+
 # Form Condition
 ## Form condition types
 * [MatchValues](http://lblod.data.gift/vocabularies/forms/MatchValues)
@@ -195,58 +229,6 @@ ext:validationsFG a form:FieldGroup ;
 ```ttl
 # PropertyGroup
 ..
-```
-
-# Validation
-
-## Validation types
-
-* [RequiredConstraint](http://lblod.data.gift/vocabularies/forms/RequiredConstraint)
-* [MaxLength](http://lblod.data.gift/vocabularies/forms/MaxLength)
-* [Codelist](http://lblod.data.gift/vocabularies/forms/Codelist)
-* [ExactValueConstraint](http://lblod.data.gift/vocabularies/forms/ExactValueConstraint)
-* [UriConstraint](http://lblod.data.gift/vocabularies/forms/UriConstraint)
-* [ValidDate](http://lblod.data.gift/vocabularies/forms/ValidDate)
-* [ValidDateTime](http://lblod.data.gift/vocabularies/forms/ValidDateTime)
-* [ValidInteger](http://lblod.data.gift/vocabularies/forms/ValidInteger)
-* [PositiveNumber](http://lblod.data.gift/vocabularies/forms/PositiveNumber)
-* [ConceptSchemeConstraint](http://lblod.data.gift/vocabularies/forms/ConceptSchemeConstraint)
-* [ValidYear](http://lblod.data.gift/vocabularies/forms/ValidYear)
-* [ValidEmail](http://lblod.data.gift/vocabularies/forms/ValidEmail)
-* [ValidIBAN](http://lblod.data.gift/vocabularies/forms/ValidIBAN)
-* [ValidPhoneNumber](http://lblod.data.gift/vocabularies/forms/ValidPhoneNumber)
-
-## Grouping types
-* [Bag](http://lblod.data.gift/vocabularies/forms/Bag): validator is expected to be able to do some custom validation a collection off values
-* [MatchSome](http://lblod.data.gift/vocabularies/forms/MatchSome): validator can only process one value BUT only some (1 or more) off those values that get passed to the validator have to adhere
-* [MatchEvery](http://lblod.data.gift/vocabularies/forms/MatchEvery): validator can only process one value BUT all values that get passed to the validator have to adhere
-### Grouping type examples
-
-#### Bag
-```ttl
-nodes:myCoolValidationNode
-    a form:RequiredConstraint;
-    form:grouping form:Bag;
-    sh:order 1;
-    sh:resultMessage "Dit veld is verplicht.".
-```
-
-#### MatchSome
-```ttl
-nodes:myCoolValidationNode
-    a form:ExactValueConstraint ;
-    form:grouping form:MatchSome ;
-    form:customValue "1" ;
-```
-
-#### MatchEvery
-```ttl
-nodes:myCoolValidationNode
-    a form:MaxLength;
-    form:grouping form:MatchEvery;
-    form:max "999";
-    sh:order 1;
-    sh:resultMessage "Dit veld is verplicht.".
 ```
 
 # Optional Form Features
