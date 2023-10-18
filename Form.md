@@ -276,3 +276,5 @@ ext:propertyGroupL a form:Listing;
   sh:group ext:mainPg;
   sh:order 1 .
 ```
+
+## [Next up `Validation on fields`](https://github.com/lblod/ember-submission-form-fields/wiki/Validation-on-fields)
