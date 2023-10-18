@@ -17,6 +17,35 @@ For each field within this addon, you have the flexibility to implement various 
 * [ValidIBAN](http://lblod.data.gift/vocabularies/forms/ValidIBAN)
 * [ValidPhoneNumber](http://lblod.data.gift/vocabularies/forms/ValidPhoneNumber)
 
+# Adding a validation
+Validations on a field are put under the predicate `form:validations` and followed by a `blankNode` or by a `specific node`. A `blankNode` is an object that is not defined by an id or name.
+
+**BlankNode**: A blankNode is created with the `[]` in there you define the `type` of the validation you are adding with it's necessary values.
+```
+ext:myField ;
+    form:validations 
+        [
+            a form:PositiveNumber;
+            form:grouping form:MatchEvery;
+            sh:path ext:numericalInputValue;
+            sh:order 1;
+            sh:resultMessage "Needs to be positive"
+        ] ;
+```
+
+**Specific node**: When you create a validation object for example `nodes:myPositiveNumberValidationNode` you can just add that as value of the predicate `form:validations`
+```
+nodes:myPositiveNumberValidationNode a form:PositiveNumber;
+    form:grouping form:MatchEvery ;
+    sh:path ext:numericalInputValue ;
+    sh:order 1 ;
+    sh:resultMessage "Needs to be positive"
+
+ext:myField ;
+    form:validations nodes:myPositiveNumberValidationNode ;
+```
+ 
+
 # Examples
 
 ## Positive number
