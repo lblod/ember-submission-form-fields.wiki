@@ -5,4 +5,4 @@ When creating new functionality for the `ember-submission-form-fields` you can d
 3. As you are serving the test app everything you are adding will be visual in the application as you are implementing it.
 4. Once your feature is done create a [PR](https://github.com/lblod/ember-submission-form-fields/compare) and let it be reviewed by another developer.
 
-**Note**: This addon is used in `multiple applications` so When updating things in this addon make absolutely sure that you are `not breaking` anything.
+**Note**: This addon is used in `multiple applications` so when updating things in this addon make absolutely sure that you are `not breaking` anything.
