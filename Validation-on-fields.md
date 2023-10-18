@@ -44,7 +44,22 @@ nodes:myPositiveNumberValidationNode a form:PositiveNumber;
 ext:myField ;
     form:validations nodes:myPositiveNumberValidationNode ;
 ```
- 
+
+# Path
+
+This one is very important to ensure that the validation targets the correct data in your application, it's essential that the `path` on the field corresponds to the `path` on the validation node. Alignment between these paths is crucial for the validation process to accurately target the desired data and ensure that the validation rules are applied to the correct field. 
+
+```ttl
+ext:numericalInputField a form:Field ;
+    ...
+    sh:path ext:numericalInputValue; <= path on field
+    form:validations 
+        [
+            a form:PositiveNumber;
+            ...
+            sh:path ext:numericalInputValue; <= path on validation
+        ] ;
+```
 
 # Examples
 
