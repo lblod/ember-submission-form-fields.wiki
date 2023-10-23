@@ -2,7 +2,7 @@ Within this addon, a collection of UI components is available. These components 
 
 All display types are listed [here](https://github.com/lblod/ember-submission-form-fields/wiki/Form#field-display-types)
 
-## Registering new form field components TODO remove from readme.md
+## Registering new form field components
 
 If your app wants to support display types that aren't supported by the built-in components you can use the `registerFormFields` util.
 
