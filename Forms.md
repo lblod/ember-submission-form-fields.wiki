@@ -37,6 +37,76 @@ ext:inputField a form:Field ;
 ext:mainFg form:hasField ext:inputField . 
 ```
 
+In your frontend application, you can use the RdfForm component to make a basic form, with the ttl-code above this will become a form with one basic input field. This is the HBS:
+
+``` hbs
+<RdfForm
+    @groupClass="au-o-grid__item"
+    @form={{this.form}}
+    @graphs={{this.graphs}}
+    @formStore={{this.formStore}}
+    @forceShowErrors={{true}}
+    @useNewListingLayout={{true}}
+    @sourceNode={{this.sourceNode}}
+/>
+```
+
+Using this this JavaScript code, the formTtl is the actual turtle code that we used above:
+
+``` js
+import Controller from '@ember/controller';
+
+import { tracked } from '@glimmer/tracking';
+import { inject as service } from '@ember/service';
+import { ForkingStore } from '@lblod/ember-submission-form-fields';
+import { sym as RDFNode } from 'rdflib';
+import { FORM, RDF } from '../../utils/rdflib';
+
+export const GRAPHS = {
+  formGraph: new RDFNode('http://data.lblod.info/form'),
+  metaGraph: new RDFNode('http://data.lblod.info/metagraph'),
+  sourceGraph: new RDFNode(`http://data.lblod.info/sourcegraph`),
+};
+
+const SOURCE_NODE = new RDFNode('http://frontend.poc.form.builder/sourcenode');
+
+export default class FormController extends Controller {
+  @tracked formStore;
+  @tracked form;
+
+  graphs = GRAPHS;
+  sourceNode = SOURCE_NODE;
+
+  constructor() {
+    super(...arguments)
+    
+    this.formStore = new ForkingStore();
+    this.formStore.parse(formTtl, GRAPHS.formGraph.value, 'text/turtle');
+    
+
+    this.form = this.formStore.any(
+      undefined,
+      RDF('type'),
+      FORM('Form'),
+      GRAPHS.formGraph
+    );
+
+  }
+```
+
+This is where we get RDF and FORM from:
+
+``` js
+import { Namespace } from 'rdflib';
+
+/**
+ * Namespaces
+ */
+export const RDF = new Namespace('http://www.w3.org/1999/02/22-rdf-syntax-ns#');
+export const FORM = new Namespace('http://lblod.data.gift/vocabularies/forms/');
+```
+
+
 # Fields
 ## Field predicates
 * [sh:name](http://www.w3.org/ns/shacl#name)
