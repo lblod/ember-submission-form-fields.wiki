@@ -4,3 +4,14 @@
     * [Installation](https://github.com/lblod/ember-submission-form-fields/wiki/Getting-started#Installation)
     * [Dummy Application](https://github.com/lblod/ember-submission-form-fields/wiki/Getting-started#running-the-dummy-application)
     * [Development](https://github.com/lblod/ember-submission-form-fields/wiki/Getting-started#development)
+* [Forms](https://github.com/lblod/ember-submission-form-fields/wiki/Form)
+    * [Creating a form with an input field](https://github.com/lblod/ember-submission-form-fields/wiki/Form#creating-a-form-with-an-input-field)
+    * [Fields](https://github.com/lblod/ember-submission-form-fields/wiki/Form#field)
+        * [Field predicates](https://github.com/lblod/ember-submission-form-fields/wiki/Form#field-predicates)
+        * [Field Display Types](https://github.com/lblod/ember-submission-form-fields/wiki/Form#field-display-types)
+        * [Grouping types](https://github.com/lblod/ember-submission-form-fields/wiki/Form#grouping-types)
+    * [Form Conditions](https://github.com/lblod/ember-submission-form-fields/wiki/Form#form-condition)
+    * [Optional Form Features](https://github.com/lblod/ember-submission-form-fields/wiki/Form#optional-form-features)
+        * [Remove and Add](https://github.com/lblod/ember-submission-form-fields/wiki/Form#remove-and-add)
+
+    
