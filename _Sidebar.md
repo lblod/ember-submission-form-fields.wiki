@@ -12,11 +12,11 @@
 * [Forms](https://github.com/lblod/ember-submission-form-fields/wiki/Forms)
     * [Creating a form with an input field](https://github.com/lblod/ember-submission-form-fields/wiki/Forms#creating-a-form-with-an-input-field)
     * [Fields](https://github.com/lblod/ember-submission-form-fields/wiki/Form#field)
-        * [Field predicates](https://github.com/lblod/ember-submission-form-fields/wiki/Form#field-predicates)
-        * [Field Display Types](https://github.com/lblod/ember-submission-form-fields/wiki/Form#field-display-types)
-        * [Grouping types](https://github.com/lblod/ember-submission-form-fields/wiki/Form#grouping-types)
-    * [Form Conditions](https://github.com/lblod/ember-submission-form-fields/wiki/Form#form-condition)
-    * [Optional Form Features](https://github.com/lblod/ember-submission-form-fields/wiki/Form#optional-form-features)
-        * [Remove and Add](https://github.com/lblod/ember-submission-form-fields/wiki/Form#remove-and-add)
+        * [Field predicates](https://github.com/lblod/ember-submission-form-fields/wiki/Forms#field-predicates)
+        * [Field Display Types](https://github.com/lblod/ember-submission-form-fields/wiki/Forms#field-display-types)
+        * [Grouping types](https://github.com/lblod/ember-submission-form-fields/wiki/Forms#grouping-types)
+    * [Form Conditions](https://github.com/lblod/ember-submission-form-fields/wiki/Forms#form-condition)
+    * [Optional Form Features](https://github.com/lblod/ember-submission-form-fields/wiki/Forms#optional-form-features)
+        * [Remove and Add](https://github.com/lblod/ember-submission-form-fields/wiki/Forms#remove-and-add)
 
     
