@@ -3,3 +3,4 @@
     * [Compatibility](https://github.com/lblod/ember-submission-form-fields/wiki/Getting-started#compatibility)
     * [Installation](https://github.com/lblod/ember-submission-form-fields/wiki/Getting-started#Installation)
     * [Dummy Application](https://github.com/lblod/ember-submission-form-fields/wiki/Getting-started#running-the-dummy-application)
+    * [Development](https://github.com/lblod/ember-submission-form-fields/wiki/Getting-started#development)
