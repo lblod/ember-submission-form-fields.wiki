@@ -18,7 +18,7 @@
     * [Form Conditions](https://github.com/lblod/ember-submission-form-fields/wiki/Forms#form-condition)
     * [Optional Form Features](https://github.com/lblod/ember-submission-form-fields/wiki/Forms#optional-form-features)
         * [Remove and Add](https://github.com/lblod/ember-submission-form-fields/wiki/Forms#remove-and-add)
-* [Validation on Fields](https://github.com/lblod/ember-submission-form-fields/wiki/Validation-on-fields)
+* [**Validation on Fields**](https://github.com/lblod/ember-submission-form-fields/wiki/Validation-on-fields)
     * [Validation types](https://github.com/lblod/ember-submission-form-fields/wiki/Validation-on-fields#validation-types)
     * [Adding a validation](https://github.com/lblod/ember-submission-form-fields/wiki/Validation-on-fields#adding-a-validation)
     * [Path](https://github.com/lblod/ember-submission-form-fields/wiki/Validation-on-fields#path)
