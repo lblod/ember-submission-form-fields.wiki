@@ -1,5 +1,5 @@
 # Creating a form with an input field
-This is an example config file to display an `input field` in the `mainFg` (mainFieldGroup). This example comes from the [`test application`](https://github.com/lblod/ember-submission-form-fields/blob/master/tests/dummy/public/test-forms/basic-fields/form.ttl#L19). We will also see how to use it in you're frontend application (the basics).
+This is an example config file to display an `input field` in the `mainFg` (mainFieldGroup). This example comes from the [`test application`](https://github.com/lblod/ember-submission-form-fields/blob/master/tests/dummy/public/test-forms/basic-fields/form.ttl#L19). We will also see how to use it in your frontend application (the basics).
 
 ```ttl
 @prefix form: <http://lblod.data.gift/vocabularies/forms/> .
