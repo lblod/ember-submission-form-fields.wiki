@@ -26,7 +26,7 @@ For each item featured in the application, there is an associated "turtle config
 
 ## Development
 
-When creating new functionality for the `ember-submission-form-fields` you can do this by [running the test app](https://github.com/lblod/ember-submission-form-fields/wiki/Dummy-application#running-the-app) and create a dummy version of your new feature.
+When creating new functionality for the `ember-submission-form-fields` you can do this by [running the test app](https://github.com/lblod/ember-submission-form-fields/wiki/Getting-started#running-the-app) and create a dummy version of your new feature.
 
 1. Look at the titles in the test app and see if your feature belongs to an already existing section. Otherwise create a new folder for your feature.
 2. Depending on what you did in step one you can now add or create your new configuration for the feature.
