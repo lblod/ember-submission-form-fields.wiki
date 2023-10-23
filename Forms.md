@@ -37,7 +37,7 @@ ext:inputField a form:Field ;
 ext:mainFg form:hasField ext:inputField . 
 ```
 
-# Field
+# Fields
 ## Field predicates
 * [sh:name](http://www.w3.org/ns/shacl#name)
 * [sh:order](http://www.w3.org/ns/shacl#order)
@@ -138,7 +138,7 @@ nodes:myCoolValidationNode
     sh:resultMessage "Dit veld is verplicht.".
 ```
 
-# Form Condition
+# Form Conditions
 ## Form condition types
 * [MatchValues](http://lblod.data.gift/vocabularies/forms/MatchValues)
 * [SingleCodelistValue](http://lblod.data.gift/vocabularies/forms/SingleCodelistValue)
