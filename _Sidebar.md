@@ -9,7 +9,7 @@
     * [RDF form](https://github.com/lblod/ember-submission-form-fields/wiki/Components#rdf-form)
         * [Config files (.ttl)](https://github.com/lblod/ember-submission-form-fields/wiki/Components#config-files-ttl)
         * [Graphs](https://github.com/lblod/ember-submission-form-fields/wiki/Components#graphs)
-* [Forms](https://github.com/lblod/ember-submission-form-fields/wiki/Form)
+* [Forms](https://github.com/lblod/ember-submission-form-fields/wiki/Forms)
     * [Creating a form with an input field](https://github.com/lblod/ember-submission-form-fields/wiki/Form#creating-a-form-with-an-input-field)
     * [Fields](https://github.com/lblod/ember-submission-form-fields/wiki/Form#field)
         * [Field predicates](https://github.com/lblod/ember-submission-form-fields/wiki/Form#field-predicates)
