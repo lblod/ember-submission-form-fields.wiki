@@ -4,7 +4,7 @@ This addon makes it possible to dynamically display UI components within a front
 Within this documentation, you will find information on the following key topics:
 - [Getting Started](https://github.com/lblod/ember-submission-form-fields/wiki/Getting-started)
 - [Components](https://github.com/lblod/ember-submission-form-fields/wiki/Components)
-- [Form](https://github.com/lblod/ember-submission-form-fields/wiki/Form)
+- [Forms](https://github.com/lblod/ember-submission-form-fields/wiki/Forms)
 
 ## Other
 
