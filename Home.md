@@ -5,3 +5,4 @@ Within this documentation, you will find information on the following key topics
 - [Getting Started](https://github.com/lblod/ember-submission-form-fields/wiki/Getting-started)
 - [Components](https://github.com/lblod/ember-submission-form-fields/wiki/Components)
 - [Forms](https://github.com/lblod/ember-submission-form-fields/wiki/Forms)
+- [Validations](https://github.com/lblod/ember-submission-form-fields/wiki/Validation-on-fields)
