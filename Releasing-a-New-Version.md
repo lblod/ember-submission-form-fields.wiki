@@ -1,7 +1,7 @@
 We use [`release-it`](https://github.com/release-it/release-it) to handle our release flow 
 
 ### Prerequisites
-- All PRs that need to show up in the changelog need a descriptive title and [correct label].
+- All PRs that need to show up in the changelog need a descriptive title and [correct label](https://github.com/lerna/lerna-changelog#usage).
 
 ### Generating the changelog (optional)
 At the moment the changelog is updated manually. To make this a bit easier you can generate a basic changelog based on the merged PRs with [`lerna-changelog`](https://github.com/lerna/lerna-changelog).
