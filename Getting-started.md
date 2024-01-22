@@ -1,18 +1,4 @@
-## Compatibility
-
-* Ember.js v3.28 or above
-* Ember CLI v3.28 or above
-* Node.js v14 or above
-* ember-auto-import v2+
-
-
-## Installation
-```
-ember install @lblod/ember-submission-form-fields
-```
-
-
-## Running the Dummy Application
+## Running the demonstration Application
 
 This addon includes a demonstration application that serves as a visual showcase for all the components and items featured within. This application allows users to interact with and observe each component or item in action, providing a hands-on experience to better understand their functionality.
 
