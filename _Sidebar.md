@@ -23,6 +23,5 @@
     * [Adding a validation](https://github.com/lblod/ember-submission-form-fields/wiki/Validation-on-fields#adding-a-validation)
     * [Path](https://github.com/lblod/ember-submission-form-fields/wiki/Validation-on-fields#path)
     * [Examples](https://github.com/lblod/ember-submission-form-fields/wiki/Validation-on-fields#examples)
-* [Documentation](https://github.com/lblod/ember-submission-form-fields/wiki/Documentation)
-* [Releasing a New Version](https://github.com/lblod/ember-submission-form-fields/wiki/Releasing-a-New-Version)
+* [Data Model Spec](https://github.com/lblod/ember-submission-form-fields/wiki/Data-model-specification)
     
