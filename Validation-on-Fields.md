@@ -77,6 +77,8 @@ ext:someDateField a form:Field ;
         ] ;
 ```
 
+When a field fails on a warning validation it will look different compared to the fields with errors. Validating the form will also ignore any warning validations, so forms can still be submitted even if there are warnings visible.
+
 ## Examples
 
 Examples sometimes make it easier to understand how it works. That's why I created a [PR](https://github.com/lblod/ember-submission-form-fields/pull/154) that has a starting point to show all the validations that are possible on fields. As long as this is not merged you can just find examples there under `Basic form fields with validations`
