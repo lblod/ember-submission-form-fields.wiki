@@ -61,7 +61,21 @@ ext:numericalInputField a form:Field ;
             sh:path ext:numericalInputValue; <= path on validation
         ] ;
 ```
+## Validation severity
+Validations that fail are considered errors by default. Sometimes you simply want to draw attention to a certain field if the provided value is strange, but not _wrong_. For those cases it is possible to configure the validation to be a warning instead. You can do this by adding the `sh:severity` predicate with the `sh:Warning` value.
 
+```ttl
+ext:someDateField a form:Field ;
+    ...
+    sh:path ext:someDate; <= path on field
+    form:validations 
+        [
+            a form:DateInPast;
+            ...
+            sh:path ext:someDate;
+            sh:severity sh:Warning;
+        ] ;
+```
 
 ## Examples
 
