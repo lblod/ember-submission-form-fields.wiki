@@ -16,6 +16,7 @@ For each field within this addon, you have the flexibility to implement various 
 * [ValidEmail](http://lblod.data.gift/vocabularies/forms/ValidEmail)
 * [ValidIBAN](http://lblod.data.gift/vocabularies/forms/ValidIBAN)
 * [ValidPhoneNumber](http://lblod.data.gift/vocabularies/forms/ValidPhoneNumber)
+* [DateInPast](http://lblod.data.gift/vocabularies/forms/DateInPast)
 
 # Adding a validation
 Validations on a field are put under the predicate `form:validations` and followed by a `blankNode` or by a `specific node`. A `blankNode` is an object that is not defined by an id or name.
