@@ -1,6 +1,6 @@
 For each field within this addon, you have the flexibility to implement various types of validations, ranging from simple "required" constraints to more specific value-based validations. Below, you can find a list of available validations and instructions on how to incorporate them into your fields.
 
-# Validation types
+## Validation types
 
 * [RequiredConstraint](http://lblod.data.gift/vocabularies/forms/RequiredConstraint)
 * [MaxLength](http://lblod.data.gift/vocabularies/forms/MaxLength)
@@ -18,7 +18,7 @@ For each field within this addon, you have the flexibility to implement various 
 * [ValidPhoneNumber](http://lblod.data.gift/vocabularies/forms/ValidPhoneNumber)
 * [DateInPast](http://lblod.data.gift/vocabularies/forms/DateInPast)
 
-# Adding a validation
+## Adding a validation
 Validations on a field are put under the predicate `form:validations` and followed by a `blankNode` or by a `specific node`. A `blankNode` is an object that is not defined by an id or name.
 
 **BlankNode**: A blankNode is created with the `[]` in there you define the `type` of the validation you are adding with it's necessary values.
@@ -46,7 +46,7 @@ ext:myField ;
     form:validations nodes:myPositiveNumberValidationNode ;
 ```
 
-# Path
+## Path
 
 This one is very important to ensure that the validation targets the correct data in your application, it's essential that the `path` on the field corresponds to the `path` on the validation node. Alignment between these paths is crucial for the validation process to accurately target the desired data and ensure that the validation rules are applied to the correct field. 
 
@@ -62,11 +62,12 @@ ext:numericalInputField a form:Field ;
         ] ;
 ```
 
-# Examples
+
+## Examples
 
 Examples sometimes make it easier to understand how it works. That's why I created a [PR](https://github.com/lblod/ember-submission-form-fields/pull/154) that has a starting point to show all the validations that are possible on fields. As long as this is not merged you can just find examples there under `Basic form fields with validations`
 
-## Positive number
+### Positive number
 ```ttl
 ext:numericalInputField a form:Field ;
     sh:name "Numerical input" ;
