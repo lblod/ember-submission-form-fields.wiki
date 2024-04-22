@@ -7,7 +7,7 @@ Adding extra configuration to a field by adding new predicates for each option i
 ### Field options
 
 ```ttl
-@prefix fieldOption: <http://lblod.data.gift/vocabularies/field-options/> .
+@prefix fieldOption: <http://lblod.data.gift/vocabularies/forms/field-options/> .
 ```
 
 #### Conceptscheme
