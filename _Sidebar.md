@@ -15,6 +15,7 @@
         * [Field predicates](https://github.com/lblod/ember-submission-form-fields/wiki/Forms#field-predicates)
         * [Field Display Types](https://github.com/lblod/ember-submission-form-fields/wiki/Forms#field-display-types)
         * [Grouping types](https://github.com/lblod/ember-submission-form-fields/wiki/Forms#grouping-types)
+        * [Options](https://github.com/lblod/ember-submission-form-fields/wiki/Field-options)
     * [Form Conditions](https://github.com/lblod/ember-submission-form-fields/wiki/Forms#form-condition)
     * [Optional Form Features](https://github.com/lblod/ember-submission-form-fields/wiki/Forms#optional-form-features)
         * [Remove and Add](https://github.com/lblod/ember-submission-form-fields/wiki/Forms#remove-and-add)
