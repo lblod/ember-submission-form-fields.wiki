@@ -1,8 +1,6 @@
 # Field Options
 
-For some components it is possible to add some more configuration. There are two supported ways to do this. We can use the predicate `form:options` (<http://lblod.data.gift/vocabularies/forms/options>) that has a string value. This string value will hold the different options as a json object. If you do it with the `form:options` predicate know that this is the deprecated way of adding it. 
-
-Adding extra configuration to a field by adding new predicates for each option is the way to go. Below you can find the available options and how you should be adding them.
+Adding extra configuration to a field by adding new predicates for each option. Below you can find the available options and how you should be adding them.
 
 ### Field options
 
@@ -41,4 +39,25 @@ object: A boolean value to enable or disable the search functionality of the com
 ```ttl
 ext:subject
     fieldOption:searchEnabled true ;
+```
+
+### Deprecated ⚠️
+Another way for adding these options is by using the predicate `form:options` (<http://lblod.data.gift/vocabularies/forms/options>) that has a string value. This string will hold the different options as a json object. If you do it with the `form:options` predicate know that this is the **deprecated** way of adding it. 
+
+When you see options added through `form:options` predicate as a string containg a json object please update the code to use the separate predicates. Below you will find how the options can be passed through the form:options predicate
+
+#### form:options
+```ttl
+@prefix form: <http://lblod.data.gift/vocabularies/forms/> .
+
+ext:myField a form:Field ;
+#   ...other predicates
+    form:options  """
+          {
+             "conceptScheme":"http://example-concept-schemes/concept-schemes/foo-bar-baz",
+             "orderBy": "http://purl.org/linked-data/cube#order",
+             "searchEnabled":false
+          }
+    """ ;
+    sh:group ext:mainPg.
 ```
