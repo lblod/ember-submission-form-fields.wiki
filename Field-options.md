@@ -5,7 +5,7 @@ Adding extra configuration to a field by adding new predicates for each option. 
 ### Field options
 
 ```ttl
-@prefix fieldOption: <http://lblod.data.gift/vocabularies/forms/field-options/> .
+@prefix fieldOption: <http://lblod.data.gift/vocabularies/field-options/> .
 ```
 
 #### Conceptscheme
@@ -44,7 +44,7 @@ ext:subject
 ### Deprecated ⚠️
 Another way for adding these options is by using the predicate `form:options` (<http://lblod.data.gift/vocabularies/forms/options>) that has a string value. This string will hold the different options as a json object. If you do it with the `form:options` predicate know that this is the **deprecated** way of adding it. 
 
-When you see options added through `form:options` predicate as a string containg a json object please update the code to use the separate predicates. Below you will find how the options can be passed through the form:options predicate
+When you see options added through `form:options` predicate as a string containing a json object please update the code to use the separate predicates. Below you will find how the options can be passed through the form:options predicate
 
 #### form:options
 ```ttl
